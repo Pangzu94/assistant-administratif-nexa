@@ -1,0 +1,21 @@
+# Déploiement gratuit sur Render (render.com) : New + > Blueprint > ce dépôt, ou New + > Web Service.
+# La clé API n'est PAS ici : elle se saisit dans Render > Environment (sync: false = valeur secrète demandée).
+services:
+  - type: web
+    name: assistant-nexa
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python ui.py
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: LLM_URL
+        value: https://api.anthropic.com/v1/messages
+      - key: LLM_MODEL
+        value: claude-haiku-5-5
+      - key: LLM_API_KEY
+        sync: false
+      - key: GRADIO_ANALYTICS_ENABLED
+        value: "False"
