@@ -1,7 +1,7 @@
 # Assistant administratif de l'école · NEXA Digital School
 
-**🌐 Application en ligne : https://assistant-nexa.onrender.com** ← *à remplacer par l'adresse réelle après le déploiement (voir § 4)*
-**Dépôt GitHub (facultatif) : _à compléter_**
+**🌐 Application en ligne : https://assistant-nexa.onrender.com**
+**Dépôt GitHub : https://github.com/Pangzu94/assistant-administratif-nexa**
 **Équipe : Gwanael PANG, Moufdi BELBOUAB** · M2 Data & IA · BC3 · projet « Création d'un chatbot »
 
 Assistant IA (chatbot agentique) pour le personnel d'une école : il répond en langage naturel à des questions
@@ -88,9 +88,8 @@ Plus : `preparer_brouillon` (avertissement, relance de convention, d'échéance,
    est lu automatiquement). Sinon : **New + → Web Service**, build `pip install -r requirements.txt`,
    start `python ui.py`, offre **Free**.
 3. Dans **Environment**, saisissez la valeur secrète `LLM_API_KEY` (jamais dans le code ni dans le zip).
-   Sans clé, ajoutez `LLM_MODE=simule`.
-4. L'application écoute sur le port fourni par Render (`PORT`). Recopiez l'adresse `https://….onrender.com`
-   en haut de ce fichier et dans le dossier.
+   Sans clé, l'application passe automatiquement en LLM simulé (le bandeau l'indique).
+4. L'application écoute sur le port fourni par Render (`PORT`). Adresse publique : https://assistant-nexa.onrender.com
 
 L'offre gratuite met le service en veille après 15 minutes sans visite : le premier chargement prend
 environ 1 minute. Ouvrez l'adresse quelques minutes avant la correction.
