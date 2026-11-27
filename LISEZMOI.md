@@ -13,7 +13,7 @@ Toutes les données sont **fictives** (identifiants ETU-0001, INT-001).
 ## 1. Lancer en 5 minutes (Windows, macOS, Linux · Python 3.10 à 3.12)
 
 ```bash
-cd NOMS_Projet_Assistant
+cd PANG_BELBOUAB_Projet_Assistant
 python -m venv .venv
 # Windows : .venv\Scripts\activate      macOS / Linux : source .venv/bin/activate
 pip install -r requirements.txt
@@ -97,6 +97,5 @@ environ 1 minute. Ouvrez l'adresse quelques minutes avant la correction.
 ## 5. Rendre le projet
 
 ```bash
-python make_zip.py     # crée ../NOMS_Projet_Assistant.zip et vérifie : ni .env, ni .venv, ni __pycache__, ni clé
+python make_zip.py     # crée ../PANG_BELBOUAB_Projet_Assistant.zip et vérifie : ni .env, ni .venv, ni __pycache__, ni clé
 ```
-Renommez d'abord le dossier avec les noms de l'équipe (ex. `DUPONT_MARTIN_Projet_Assistant`).
